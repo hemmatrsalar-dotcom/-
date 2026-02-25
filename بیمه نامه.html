@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>همت زاده | مرکز بیمه بدنه و شخص ثالث</title>
+    <!-- فونت فارسی وزیرمتن -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <!-- آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- لوگو سایت -->
+    <link rel="icon" href="https://z-cdn-media.chatglm.cn/files/7a7eb975-b21a-48f4-83da-81de43040fee.png?auth_key=1872017895-cdbe8ac718674404970f15033349d84e-0-32a5f0bfab7604dc34de930d202091e0" type="image/png">
+    
+    <style>
+        :root {
+            --primary-color: #005f73; /* آبی تیره بیمه */
+            --secondary-color: #0a9396; /* فیروزه‌ای */
+            --accent-color: #ee9b00; /* نارنجی لوگو */
+            --light-bg: #f0f4f8;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+
+        /* هدر و نویگیشن */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            background: white;
+            padding: 5px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .brand-name h1 {
+            font-size: 1.8rem;
+            margin-bottom: -5px;
+            color: var(--accent-color);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .brand-name span {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .nav-menu a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent-color);
+        }
+
+        /* بخش اصلی (Hero) */
+        .hero-section {
+            background-color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .hero-content h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(238, 155, 0, 0.4);
+        }
+
+        /* خدمات */
+        .services-section {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #eee;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: var(--secondary-color);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--light-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: var(--secondary-color);
+        }
+        
+        .service-card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        /* تبلیغات ازکی */
+        .ads-section {
+            background: white;
+            padding: 30px;
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 15px;
+            border-right: 5px solid var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        
+        .ads-text {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .ads-text h3 {
+            color: var(--primary-color);
+        }
+        
+        .azki-btn {
+            background: #0066ff;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* تماس و فوتر */
+        .contact-section {
+            background: var(--primary-color);
+            color: white;
+            padding: 60px 20px;
+            margin-top: 50px;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            width: 40px;
+            text-align: center;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* دکمه‌های شناور */
+        .floating-buttons {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 999;
+        }
+
+        .float-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn { background: #25D366; }
+        .telegram-btn { background: #0088cc; }
+        .call-btn { background: var(--accent-color); }
+
+        /* موبایل */
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+            .hero-content h2 { font-size: 1.8rem; }
+            .ads-section { flex-direction: column; text-align: center; }
+            .azki-btn { margin-top: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر -->
+    <header>
+        <div class="nav-container">
+            <div class="logo-section">
+                <img src="https://z-cdn-media.chatglm.cn/files/7a7eb975-b21a-48f4-83da-81de43040fee.png?auth_key=1872017895-cdbe8ac718674404970f15033349d84e-0-32a5f0bfab7604dc34de930d202091e0" alt="لوگو بیمه خانه" class="logo-img">
+                <div class="brand-name">
+                    <h1>همت زاده</h1>
+                    <span>مرکز تخصصی خدمات بیمه</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#services">خدمات</a>
+                <a href="#ads">پیشنهاد ویژه</a>
+                <a href="#contact">تماس با ما</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش اصلی -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h2>بیمه‌ای مطمئن برای آینده‌ای امن</h2>
+            <p>ارائه دهنده انواع بیمه نامه ها در سراسر استان آذربایجان غربی</p>
+            <p style="font-size: 0.9rem; color: var(--secondary-color);">با ما بهترین پوشش‌های بیمه‌ای را تجربه کنید</p>
+            <br>
+            <a href="tel:09220637561" class="cta-button">
+                <i class="fas fa-phone-alt"></i> تماس مستقیم با مشاور
+            </a>
+        </div>
+    </section>
+
+    <!-- خدمات -->
+    <section id="services" class="services-section">
+        <h2 class="section-title">انواع خدمات بیمه</h2>
+        <div class="services-grid">
+            
+            <!-- شخص ثالث -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car-side"></i>
+                </div>
+                <h3>بیمه شخص ثالث</h3>
+                <p>پوشش مالی و جانی در قبال خسارت به اشخاص دیگر با بهترین شرایط.</p>
+            </div>
+
+            <!-- بدنه خودرو -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car-crash"></i>
+                </div>
+                <h3>بیمه بدنه خودرو</h3>
+                <p>حمایت از خودرو در برابر تصادفات، سرقت و حوادث طبیعی.</p>
+            </div>
+
+            <!-- عمر -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3>بیمه عمر</h3>
+                <p>تضمین آینده خانواده و سرمایه‌گذاری مطمئن برای سال‌های آینده.</p>
+            </div>
+
+            <!-- تکمیلی درمانی -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hospital-user"></i>
+                </div>
+                <h3>بیمه تکمیلی درمانی</h3>
+                <p>پوشش هزینه‌های پزشکی، دارویی و جراحی برای رفع دغدغه سلامتی.</p>
+            </div>
+
+            <!-- موبایل -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>بیمه موبایل</h3>
+                <p>بیمه شکست، سرقت و خرابی گوشی‌های هوشمند با حق بیمه کم.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- تبلیغات ازکی -->
+    <section id="ads" class="container">
+        <div class="ads-section">
+            <div class="ads-text">
+                <h3><i class="fas fa-shield-alt" style="color: #0066ff;"></i> خرید آنلاین از ازکی دات کام</h3>
+                <p style="margin-top:10px; color: #666;">برای مقایسه و خرید آنلاین بیمه شخص ثالث و بدنه از طریق پلتفرم معتبر ازکی اقدام کنید.</p>
+            </div>
+            <a href="https://www.azki.com" target="_blank" class="azki-btn">خرید آنلاین ازکی</a>
+        </div>
+    </section>
+
+    <!-- تماس با ما -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 style="margin-bottom: 20px; border-bottom: 2px solid var(--accent-color); display: inline-block; padding-bottom: 10px;">ارتباط با ما</h2>
+                <p>برای مشاوره رایگان و خرید بیمه با ما در تماس باشید.</p>
+                <br>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone-volume"></i>
+                    <div>
+                        <span style="opacity: 0.8; font-size: 0.9rem; display:block;">شماره تماس:</span>
+                        <a href="tel:09220637561" style="font-size: 1.3rem; font-weight: bold;">09220637561</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <div>
+                        <span style="opacity: 0.8; font-size: 0.9rem; display:block;">اینستاگرام:</span>
+                        <a href="https://instagram.com/bime_khane" target="_blank">@bime_khane</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span style="opacity: 0.8; font-size: 0.9rem; display:block;">محدوده فعالیت:</span>
+                        <span style="color: white;">استان آذربایجان غربی</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-box" style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; text-align: center;">
+                <h3 style="margin-bottom: 20px; color: var(--accent-color);">مسیرهای ارتباط سریع</h3>
+                <p>برای چت کردن کلیک کنید:</p>
+                <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px;">
+                    <!-- واتساپ -->
+                    <a href="https://wa.me/989220637561" target="_blank" style="color: #25D366; font-size: 3rem;">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <!-- تلگرام -->
+                    <a href="https://t.me/+989220637561" target="_blank" style="color: #0088cc; font-size: 3rem;">
+                        <i class="fab fa-telegram-plane"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>تمامی حقوق برای آژانس بیمه همت زاده محفوظ است &copy; 2026</p>
+        </div>
+    </section>
+
+    <!-- دکمه‌های شناور سمت چپ -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/989220637561" class="float-btn whatsapp-btn" title="چت در واتساپ">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://t.me/+989220637561" class="float-btn telegram-btn" title="پیام در تلگرام">
+            <i class="fab fa-telegram-plane"></i>
+        </a>
+        <a href="tel:09220637561" class="float-btn call-btn" title="تماس تلفنی">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+</body>
+</html>
